@@ -15,9 +15,11 @@
 #define API_NAME "Individual Calculations"
 #define CMDS \
 "TAX Calculations\n\n"\
-"list-calculations trigger-calculation get-calculation\n\n"\
+"list-calculations trigger-calculation get-calculation get-liability-summary\n\n"\
 "Final Declaration\n\n"\
-"final-declaration"
+"final-declaration\n\n"\
+"Provisional Figures Information\n\n"\
+"pfi-get pfi-amend pfi-delete"
 
 static const struct endpoint endpoints[] = {
 	{
@@ -36,10 +38,31 @@ static const struct endpoint endpoints[] = {
 		.nr_req_args	= 2,
 		.args		= "taxYear calculationId"
 	}, {
+		.name		= "get-liability-summary",
+		.api_ep		= MTD_API_EP_ICAL_GET_TLS,
+		.nr_req_args	= 2,
+		.args		= "taxYear calculationId"
+	}, {
 		.name		= "final-declaration",
 		.api_ep		= MTD_API_EP_ICAL_FINAL_DECLARATION,
 		.nr_req_args	= 3,
 		.args		= "taxYear calculationId calculationType"
+	}, {
+		.name		= "pfi-get",
+		.api_ep		= MTD_API_EP_ICAL_PFI_GET,
+		.nr_req_args	= 1,
+		.args		= "taxYear"
+	}, {
+		.name		= "pfi-amend",
+		.api_ep		= MTD_API_EP_ICAL_PFI_AMEND,
+		.nr_req_args	= 2,
+		.file_data	= true,
+		.args		= "<file> taxYear"
+	}, {
+		.name		= "pfi-delete",
+		.api_ep		= MTD_API_EP_ICAL_PFI_DELETE,
+		.nr_req_args	= 1,
+		.args		= "taxYear"
 	},
 
 	{ }
