@@ -67,6 +67,7 @@ static const struct api_ep {
 	EP_MAP_ENT(saass),
 	EP_MAP_ENT(said),
 	EP_MAP_ENT(seb),
+	EP_MAP_ENT(si),
 
 	EP_MAP_ENT(vat),
 

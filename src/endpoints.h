@@ -36,6 +36,7 @@ extern const struct _endpoint saa_endpoint;
 extern const struct _endpoint saass_endpoint;
 extern const struct _endpoint said_endpoint;
 extern const struct _endpoint seb_endpoint;
+extern const struct _endpoint si_endpoint;
 
 extern const struct _endpoint vat_endpoint;
 
