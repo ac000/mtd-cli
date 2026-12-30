@@ -6,6 +6,8 @@
  * Copyright (C) 2020 - 2026	Andrew Clayton <ac@sigsegv.uk>
  */
 
+#include <stdbool.h>
+
 #include <libmtdac/mtd.h>
 
 #include "mtd-cli.h"
