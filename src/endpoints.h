@@ -24,6 +24,7 @@ extern const struct _endpoint ifi_endpoint;
 extern const struct _endpoint iipi_endpoint;
 extern const struct _endpoint il_endpoint;
 extern const struct _endpoint ioi_endpoint;
+extern const struct _endpoint ipai_endpoint;
 extern const struct _endpoint ipi_endpoint;
 extern const struct _endpoint ir_endpoint;
 extern const struct _endpoint isb_endpoint;

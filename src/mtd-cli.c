@@ -55,6 +55,7 @@ static const struct api_ep {
 	EP_MAP_ENT(iipi),
 	EP_MAP_ENT(il),
 	EP_MAP_ENT(ioi),
+	EP_MAP_ENT(ipai),
 	EP_MAP_ENT(ipi),
 	EP_MAP_ENT(ir),
 	EP_MAP_ENT(isb),
